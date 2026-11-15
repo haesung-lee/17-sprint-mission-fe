@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# env (Render 대시보드 Environment에서 설정)
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

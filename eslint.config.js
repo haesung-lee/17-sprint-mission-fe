@@ -17,5 +17,9 @@ export default defineConfig([
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
+    rules: {
+      // 수업용 : (e) => {...} 처럼 사용하지 않는 매개변수는 허용
+      'no-unused-vars': ['error', { args: 'none' }],
+    },
   },
 ])
